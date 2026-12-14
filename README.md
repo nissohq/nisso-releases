@@ -2,7 +2,7 @@
 
 Installers and engine packs for [Nisso](https://nisso.app), a self-hosted AI agent app for macOS: a team of AI bots that works on your own Mac and asks you when something needs your decision.
 
-**[Download the latest release (.dmg, about 118 MB)](https://github.com/nissohq/nisso-releases/releases/latest)**
+**[Download the latest release (.dmg, about 124 MB)](https://github.com/nissohq/nisso-releases/releases/latest)**
 
 Requires macOS 13 or later on Apple silicon. There is no Intel, Windows or Linux version of the app.
 
